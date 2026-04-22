@@ -1,0 +1,16 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  margin-top: 50px;
+}
+
+button {
+  padding: 15px 25px;
+  font-size: 18px;
+  border-radius: 10px;
+}
+
+.consent {
+  color: gray;
+  margin-bottom: 20px;
+}
